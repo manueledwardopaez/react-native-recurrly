@@ -6,6 +6,7 @@ export default function SignIn() {
     <View>
       <Text>Sign In</Text>
       <Link href="/(auth)/sign-up">Create an account</Link>
+      <Link href="/">BACK to NORMAL</Link>
     </View>
   );
 }
